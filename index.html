@@ -3,13 +3,14 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="TechOrbit provides innovative web development, software development, mobile app development and IT consulting solutions.">
         <title>TechOrbit | Home</title>
         <link rel="stylesheet" href="CSS/style.css">
     </head>
     <body>
         <header>
             <a href="#home"><h1> TechOrbit</h1></a>
-            <nav>
+            <nav aria-label="Main navigation">
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
                 <a href="#services">Services</a>
@@ -110,7 +111,7 @@
                 <label for="email">Email Address:</label>
                 <input type="email" id="email" name="email" required placeholder="enter your email address">
                 <label for="phone">Phone Number:</label>
-                <input type="tel" id="phone" name="phone" required placeholder="enter your number">
+                <input type="tel" id="phone" name="phone"pattern="[0-9]{10}" required placeholder="enter your number">
                 <label for="Subject">Subject</label>
                 <input type="text" id="Subject" name="Subject" placeholder="Enter the subject" required>
                 <label for="message">Message:</label>
@@ -119,7 +120,7 @@
                 </form>
                 <h3>Contact Information</h3>
                 <a href="mailto:info@TechOrbit.com">Email: info@TechOrbit.com</a><br>
-                <a href="tel:+91 9876543210"> Call Us: +91 9876543210 </a>
+                <a href="tel:+919876543210"> Call Us: +91 9876543210 </a>
             </section>
         </main>
         <footer>
@@ -138,6 +139,7 @@
                 <div class="footer-contact">
                     <h3>Contact Us</h3>
                     <p>Email:info@TechOrbit.com</p>
+                    <a href="tel:+919876543210"> Call Us: +91 9876543210 </a>
                 </div>
                 
             </div>
